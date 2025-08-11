@@ -1,0 +1,41 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, si usas `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Directorios de módulos y dependencias descargadas (mod cache)
+vendor/
+
+# Archivos de configuración de entorno o editor
+.env
+.env.*
+
+# Carpetas temporales
+tmp/
+temp/
+
+# Archivos de logs
+*.log
+
+# Archivos específicos de IDEs y editores
+.vscode/
+.idea/
+*.iml
+
+# Archivos generados por GoLand u otros IDEs
+*.orig
+
+# Carpeta con ejecutables generados en el proyecto
+bin/
+
+# Carpetas y archivos creados por sistema operativo (ejemplo macOS)
+.DS_Store
+Thumbs.db
